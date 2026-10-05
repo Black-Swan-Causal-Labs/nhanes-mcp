@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.Black-Swan-Causal-Labs/nhanes-mcp",
+  "name": "com.blackswancausallabs/nhanes-mcp",
   "title": "NHANES (design-correct survey analysis)",
   "description": "Design-correct NHANES analysis: survey weights, pooled cycles, CIs and NCHS reliability flags.",
   "websiteUrl": "https://blackswancausallabs.com/blog.html",

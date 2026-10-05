@@ -1,6 +1,6 @@
 # nhanes-mcp
 
-<!-- mcp-name: io.github.Black-Swan-Causal-Labs/nhanes-mcp -->
+<!-- mcp-name: com.blackswancausallabs/nhanes-mcp -->
 
 An MCP server for **design-correct**, conversational access to NHANES public-use data.
 Black Swan Causal Labs · MIT license · v0.5 · [PyPI](https://pypi.org/project/nhanes-mcp/) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=nhanes-mcp)
@@ -146,7 +146,7 @@ python tests/benchmark_nchs.py          # reproduces published NCHS estimates (n
 ## Changelog
 
 - **0.5.1** — First release on PyPI (`uvx nhanes-mcp`) and the official MCP Registry
-  (`io.github.Black-Swan-Causal-Labs/nhanes-mcp`). Packaging metadata only; no analysis changes.
+  (`com.blackswancausallabs/nhanes-mcp`). Packaging metadata only; no analysis changes.
 - **0.5.0** — `show_results` tool (text + structured results; interactive view via the optional
   Results Explorer add-on); one-command install with `uvx`; analysis guidance rule 11.
 - **0.4.1** — Comparisons inside missing-aware functions now return missing when an operand is missing, so
