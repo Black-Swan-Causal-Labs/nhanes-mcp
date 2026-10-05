@@ -1,7 +1,9 @@
 # nhanes-mcp
 
+<!-- mcp-name: io.github.Black-Swan-Causal-Labs/nhanes-mcp -->
+
 An MCP server for **design-correct**, conversational access to NHANES public-use data.
-Black Swan Causal Labs · MIT license · v0.5
+Black Swan Causal Labs · MIT license · v0.5 · [PyPI](https://pypi.org/project/nhanes-mcp/) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=nhanes-mcp)
 
 Most "chat with a dataset" layers let an agent compute an unweighted mean. With NHANES that
 answer is wrong. This server makes the defensible analysis the default: the agent asks a question
@@ -80,10 +82,9 @@ Estimates were checked against published NCHS results (`validation/`):
 
 Paste this into Claude (Cowork or Claude Code), or any agent that can run commands on your computer:
 
-> Install the nhanes-mcp MCP server from https://github.com/Black-Swan-Causal-Labs/nhanes-mcp for Claude
-> Desktop. Install `uv` if it is missing, then add this entry to my Claude Desktop config
-> (`claude_desktop_config.json`), using the full path to `uvx`:
-> `"nhanes": {"command": "uvx", "args": ["--from", "git+https://github.com/Black-Swan-Causal-Labs/nhanes-mcp", "nhanes-mcp"]}`.
+> Install the nhanes-mcp MCP server (PyPI package `nhanes-mcp`) for Claude Desktop. Install `uv` if it is
+> missing, then add this entry to my Claude Desktop config (`claude_desktop_config.json`), using the full
+> path to `uvx`: `"nhanes": {"command": "uvx", "args": ["nhanes-mcp"]}`.
 > Keep my existing servers. Then tell me to restart Claude Desktop.
 
 ### One line in the config (uvx)
@@ -94,12 +95,13 @@ With [uv](https://docs.astral.sh/uv/) installed, add to `claude_desktop_config.j
 ```json
 "nhanes": {
   "command": "uvx",
-  "args": ["--from", "git+https://github.com/Black-Swan-Causal-Labs/nhanes-mcp", "nhanes-mcp"]
+  "args": ["nhanes-mcp"]
 }
 ```
 
-`uvx` fetches the server and its dependencies into an isolated environment on first launch; no clone or
-virtual environment to manage.
+`uvx` fetches the server from [PyPI](https://pypi.org/project/nhanes-mcp/) into an isolated environment on
+first launch; no clone or virtual environment to manage. To run the latest code from GitHub instead, use
+`"args": ["--from", "git+https://github.com/Black-Swan-Causal-Labs/nhanes-mcp", "nhanes-mcp"]`.
 
 ### From source (for development)
 
@@ -143,6 +145,8 @@ python tests/benchmark_nchs.py          # reproduces published NCHS estimates (n
 
 ## Changelog
 
+- **0.5.1** — First release on PyPI (`uvx nhanes-mcp`) and the official MCP Registry
+  (`io.github.Black-Swan-Causal-Labs/nhanes-mcp`). Packaging metadata only; no analysis changes.
 - **0.5.0** — `show_results` tool (text + structured results; interactive view via the optional
   Results Explorer add-on); one-command install with `uvx`; analysis guidance rule 11.
 - **0.4.1** — Comparisons inside missing-aware functions now return missing when an operand is missing, so
