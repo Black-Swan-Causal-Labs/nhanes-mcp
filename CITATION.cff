@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: >-
+  Please cite this software if you use it in your research. If you use NHANES
+  data, also cite the National Center for Health Statistics and the survey
+  cycles and files
+  analyzed.
+type: software
+title: "NHANES MCP Server"
+authors:
+  - family-names: "Diaz-Decaro"
+    given-names: "John"
+    affiliation: "Black Swan Causal Labs"
+    orcid: "https://orcid.org/0000-0001-6487-2113"
+version: "0.5.1"
+license: MIT
+repository-code: "https://github.com/Black-Swan-Causal-Labs/nhanes-mcp"
+abstract: >-
+  The NHANES MCP Server supports analysis of public-use National Health and
+  Nutrition Examination Survey files through the Model Context Protocol. It
+  combines files across survey cycles, applies survey weights and accounts for
+  the complex sample design when estimating uncertainty. It reports
+  reliability flags for review. Black Swan Causal Labs developed this software
+  independently of NCHS and
+  CDC.
+keywords:
+  - NHANES
+  - complex surveys
+  - survey weights
+  - epidemiology
+  - Model Context Protocol
