@@ -1,5 +1,7 @@
 # nhanes-mcp
 
+[![DOI: 10.5281/zenodo.25368564](https://zenodo.org/badge/DOI/10.5281/zenodo.25368564.svg)](https://doi.org/10.5281/zenodo.25368564)
+
 <!-- mcp-name: com.blackswancausallabs/nhanes-mcp -->
 
 An MCP server for **design-correct**, conversational access to NHANES public-use data.
